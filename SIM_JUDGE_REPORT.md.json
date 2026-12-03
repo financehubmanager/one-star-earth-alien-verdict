@@ -1,0 +1,367 @@
+{
+ "slug": "u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 8,
+ "total_tokens": 14182,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A explicitly establishes an alien reviewer via Kepler-442b, while B leaves the reviewer's origin ambiguous."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's exoplanet commute makes the human airport and oxygen-selling customs feel more like an alien visitor's fresh observation."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A's specific Kepler-442b destination sharpens the single logged complaint, while B's 'flight home' is vaguer."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both use deadpan understatement without exclamation or piled insults."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both stay within two sentences and end with a publishable review-style verdict."
+       }
+      ],
+      "reason": "A wins first on criterion 1 because it clearly frames the reviewer as an alien tourist, whereas B could be read as a human or ambiguous narrator; A also makes the specific complaint more vivid with Kepler-442b.",
+      "tokens": 2213
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B explicitly frames the reviewer as an alien returning to Kepler-442b, while A only implies it."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both treat oxygen as a hotel amenity and airport checkout as an absurd visitor experience."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both land the same specific, vivid complaint about paid oxygen and slow checkout."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both use deadpan understatement without exclamation or piled insults."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both stay in two sentences and end with a publishable one-star verdict."
+       }
+      ],
+      "reason": "B wins on the first and most important criterion because it makes the alien tourist perspective explicit with the return flight to Kepler-442b; A leaves that framing ambiguous.",
+      "tokens": 1893
+     }
+    ],
+    "avg_margin": 2.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4106
+   }
+  ],
+  [
+   "REF-Fortune-R2-#11",
+   {
+    "x": "NEW",
+    "y": "REF-Fortune-R2-#11",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Fortune-R2-#11"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is clearly an alien tourist reviewing Earth; B is not an alien review at all."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A treats oxygen as a hotel amenity and airport checkout as alien travel absurdity; B is generic human advice."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A names a specific airport oxygen-bottle charge; B has no concrete travel complaint."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A uses deadpan understatement; B is earnest and serious."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A is a two-sentence review with a publishable one-star verdict; B is one sentence and not a review."
+       }
+      ],
+      "reason": "Entry A satisfies the core alien-tourist-review premise with a specific deadpan complaint and a real review verdict, while Entry B is not an alien review of Earth at all.",
+      "tokens": 1226
+     },
+     {
+      "order": [
+       "REF-Fortune-R2-#11",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is clearly an alien tourist review of Earth; A is not."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B treats oxygen as a hotel amenity and airport checkout as alien travel friction."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B lands one vivid specific complaint about paid bottled oxygen and slow checkout."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B is deadpan and understated; A is motivational rather than comic review."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B stays in two sentences and includes a publishable one-star verdict."
+       }
+      ],
+      "reason": "B satisfies the core alien-tourist-review premise with a specific, deadpan Earth complaint, while A is not an alien review at all.",
+      "tokens": 1166
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 2392
+   }
+  ],
+  [
+   "REF-LastWords-Prev-#1",
+   {
+    "x": "NEW",
+    "y": "REF-LastWords-Prev-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-LastWords-Prev-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is clearly a disappointed alien tourist reviewing Earth; B is not an alien review at all."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A treats oxygen as a hotel amenity and airport checkout as alien-weird travel; B is a human phone/date joke."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A lands one vivid specific complaint about paid oxygen and slow checkout; B is a punchline scenario, not a traveler's complaint."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both are deadpan and avoid exclamation or stacked insults."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A stays in two sentences and reads like a review verdict; B is three fragments and lacks a review verdict."
+       }
+      ],
+      "reason": "A wins decisively on the first criterion: it is unmistakably a one-star Earth review from a disappointed alien tourist, while B is not an alien review. A also better fulfills the specific complaint and review-format requirements.",
+      "tokens": 2470
+     },
+     {
+      "order": [
+       "REF-LastWords-Prev-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is an alien tourist review of Earth; A has no alien perspective."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B treats oxygen as a hotel amenity and airport purchase, while A is a generic driving/date joke."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B records a specific complaint about advertised free oxygen versus a $9 airport bottle."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B's deadpan one-star framing is understated; A relies on a non-review punchline."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B stays in two sentences and uses a recognizable one-star review frame, though the verdict opens it."
+       }
+      ],
+      "reason": "B wins decisively on criterion 1: it is an alien tourist's review of Earth, while A is an unrelated GPS/date joke. B also lands a specific, deadpan oxygen-amenity complaint.",
+      "tokens": 1903
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4373
+   }
+  ],
+  [
+   "REF-MondayCommit-v3-final",
+   {
+    "x": "NEW",
+    "y": "REF-MondayCommit-v3-final",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-MondayCommit-v3-final"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is a one-star Earth review from a disappointed alien tourist; B is a devops incident note."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A frames Earth through alien-tourist friction with amenities and checkout; B has no visitor or hotel/customs framing."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A cites the specific $9 oxygen bottle and slow checkout; B's specific detail is unrelated to Earth tourism."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both use deadpan understatement without exclamation or stacked insults."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A stays in two sentences and ends with a publishable review verdict; B is not a review-site entry."
+       }
+      ],
+      "reason": "Entry A satisfies the core alien-tourist review premise with a concrete, deadpan complaint, while Entry B is a devops incident joke and fails the first criterion.",
+      "tokens": 1733
+     },
+     {
+      "order": [
+       "REF-MondayCommit-v3-final",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is an alien tourist reviewing Earth; A is a DevOps incident."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B treats oxygen as a hotel amenity and airport checkout as alien-weird; A has no visitor framing."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B's specific $9 oxygen bottle and long checkout are vivid traveler complaints; A's password rotation is not."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B's deadpan absurdity lands; A is a self-own but not a review joke."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B is two sentences and opens with a publishable one-star verdict; A is not a review."
+       }
+      ],
+      "reason": "B wins criterion 1 outright because it is a disappointed alien tourist review of Earth, while A is a non-alien production incident; B also better satisfies the remaining review criteria.",
+      "tokens": 1578
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3311
+   }
+  ]
+ ]
+}
